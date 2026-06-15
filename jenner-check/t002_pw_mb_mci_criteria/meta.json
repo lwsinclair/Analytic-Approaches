@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_pw_mb_mci_criteria",
+  "source_file": "Jak Bondi and Petersen Winblad MCI criteria/Petersen-Winblad and Mark-Bondi criteria.sas",
+  "source_blob_sha": "08461c0699d87ab3f26e1daab8bf20712cf1abb4",
+  "source_commit": "6d2f27fc8aa2d5ba4eab6b696ae0beab9d5449c0",
+  "tier": "real_data",
+  "notes": "Full Petersen-Winblad and Mark-Bondi MCI classification pipeline: PROC GLM age+age^2+educg residualization per NP score (via the educg_criteria macro, 9 scores incl. log transforms), PROC MEANS residual mean/std, MERGE-BY z-score standardization, PROC SORT, cross-score merge, and the PW/MB domain-impairment DATA-step logic. autoexec stands a 24-row mock np_summary_through2022_18053 (idtype=1 Gen-2 cohort) into the in1 libname (substitution #1). Logic unchanged; produces pw_mci/jak_mci classification flags."
+}

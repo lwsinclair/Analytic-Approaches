@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-15T09:26:19.452706+00:00",
+  "_captured_run_id": "r_019eca993e927092a1d46d031eccd81c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote np_criteria (24 rows, 19 columns).",
+    "NOTE: Wrote resid_eudcg_all (24 rows, 66 columns).",
+    "NOTE: Wrote resid_eudcg_pw_all (24 rows, 85 columns).",
+    "NOTE: Wrote resid_eudcg_mb_all (24 rows, 85 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

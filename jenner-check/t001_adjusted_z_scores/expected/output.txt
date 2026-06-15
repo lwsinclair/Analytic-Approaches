@@ -1,0 +1,26 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: LMd                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3       152.92013     50.97338     42.41    <.0001
+Error                  20        24.03821      1.20191                    
+Corrected Total        23       176.95833                                 
+
+Root MSE           1.09632    R-Square            0.8642
+Dependent Mean      11.04167    Adj R-Sq            0.8438
+Coeff Var          9.92891
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  11.97115         2.62009      4.57    0.0002
+age               1  -0.10321         0.04031     -2.56    0.0187
+sex               1  -0.18444         0.45667     -0.40    0.6906
+educg             1   3.18062         0.28301     11.24    <.0001
+
+     Mean_Z_ScoreLMd   StdDev_Z_ScoreLMd
+--------------------  ------------------
+-0.05548002916666669  1.2292767752645273

@@ -1,0 +1,387 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library IN1 assigned path=./in1.
+NOTE: DATA in1.np_summary_through2022_18053
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote in1.np_summary_through2022_18053 (24 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA np_criteria
+
+
+NOTE: Read 24 rows from in1.np_summary_through2022_18053.
+NOTE: Wrote np_criteria (24 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=np_criteria
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8e310ae8-410d-417a-a92c-8f0da49f5c31/resid.avro
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rstat_LMd has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rstat2_LMd
+
+
+NOTE: Read 1 rows from rstat_LMd.
+NOTE: Wrote rstat2_LMd (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid2_LMd
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 24 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid2_LMd (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=resid2_LMd
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 24 rows from resid2_LMd.
+NOTE: Wrote resid2_LMd (24 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC GLM data=np_criteria
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8e310ae8-410d-417a-a92c-8f0da49f5c31/resid.avro
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rstat_LMr has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rstat2_LMr
+
+
+NOTE: Read 1 rows from rstat_LMr.
+NOTE: Wrote rstat2_LMr (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid2_LMr
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 24 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid2_LMr (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=resid2_LMr
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 24 rows from resid2_LMr.
+NOTE: Wrote resid2_LMr (24 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC GLM data=np_criteria
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8e310ae8-410d-417a-a92c-8f0da49f5c31/resid.avro
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rstat_ltra has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rstat2_ltra
+
+
+NOTE: Read 1 rows from rstat_ltra.
+NOTE: Wrote rstat2_ltra (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid2_ltra
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 24 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid2_ltra (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=resid2_ltra
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 24 rows from resid2_ltra.
+NOTE: Wrote resid2_ltra (24 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC GLM data=np_criteria
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8e310ae8-410d-417a-a92c-8f0da49f5c31/resid.avro
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rstat_ltrb has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rstat2_ltrb
+
+
+NOTE: Read 1 rows from rstat_ltrb.
+NOTE: Wrote rstat2_ltrb (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid2_ltrb
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 24 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid2_ltrb (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=resid2_ltrb
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 24 rows from resid2_ltrb.
+NOTE: Wrote resid2_ltrb (24 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC GLM data=np_criteria
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8e310ae8-410d-417a-a92c-8f0da49f5c31/resid.avro
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rstat_lbnt30 has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rstat2_lbnt30
+
+
+NOTE: Read 1 rows from rstat_lbnt30.
+NOTE: Wrote rstat2_lbnt30 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid2_lbnt30
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 24 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid2_lbnt30 (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=resid2_lbnt30
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 24 rows from resid2_lbnt30.
+NOTE: Wrote resid2_lbnt30 (24 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC GLM data=np_criteria
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8e310ae8-410d-417a-a92c-8f0da49f5c31/resid.avro
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rstat_Sim has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rstat2_Sim
+
+
+NOTE: Read 1 rows from rstat_Sim.
+NOTE: Wrote rstat2_Sim (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid2_Sim
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 24 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid2_Sim (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=resid2_Sim
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 24 rows from resid2_Sim.
+NOTE: Wrote resid2_Sim (24 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC GLM data=np_criteria
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8e310ae8-410d-417a-a92c-8f0da49f5c31/resid.avro
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rstat_lhvot has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rstat2_lhvot
+
+
+NOTE: Read 1 rows from rstat_lhvot.
+NOTE: Wrote rstat2_lhvot (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid2_lhvot
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 24 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid2_lhvot (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=resid2_lhvot
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 24 rows from resid2_lhvot.
+NOTE: Wrote resid2_lhvot (24 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC GLM data=np_criteria
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8e310ae8-410d-417a-a92c-8f0da49f5c31/resid.avro
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rstat_vrd has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rstat2_vrd
+
+
+NOTE: Read 1 rows from rstat_vrd.
+NOTE: Wrote rstat2_vrd (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid2_vrd
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 24 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid2_vrd (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=resid2_vrd
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 24 rows from resid2_vrd.
+NOTE: Wrote resid2_vrd (24 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC GLM data=np_criteria
+
+NOTE: OUTPUT dataset written to: /tmp/work/work/8e310ae8-410d-417a-a92c-8f0da49f5c31/resid.avro
+NOTE: Warning message:
+NOTE: In readLines(file("stdin")) : incomplete final line found on 'stdin'
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset rstat_vrr has 1 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA rstat2_vrr
+
+
+NOTE: Read 1 rows from rstat_vrr.
+NOTE: Wrote rstat2_vrr (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid2_vrr
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 24 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid2_vrr (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=resid2_vrr
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 24 rows from resid2_vrr.
+NOTE: Wrote resid2_vrr (24 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA resid_eudcg_all
+
+NOTE: Stream 1 processed 24 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 24 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 3 processed 24 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 4 processed 24 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 5 processed 24 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 6 processed 24 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 7 processed 24 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 8 processed 24 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 9 processed 24 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote resid_eudcg_all (24 rows, 66 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid_eudcg_pw_all
+
+
+NOTE: Read 24 rows from resid_eudcg_all.
+NOTE: Wrote resid_eudcg_pw_all (24 rows, 85 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA resid_eudcg_mb_all
+
+
+NOTE: Read 24 rows from resid_eudcg_all.
+NOTE: Wrote resid_eudcg_mb_all (24 rows, 85 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

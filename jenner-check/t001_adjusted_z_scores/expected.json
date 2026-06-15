@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-15T09:23:55.462863+00:00",
+  "_captured_run_id": "r_019eca97b55772e0a583c3dc92952f6a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote in1.np_summary_through2022_18053 (24 rows, 17 columns).",
+    "NOTE: Wrote np_summary (24 rows, 18 columns).",
+    "NOTE: Output dataset RegResults written.",
+    "NOTE: Table YourDataWithZScores created.",
+    "NOTE: Wrote GroupDataLMd (12 rows, 21 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

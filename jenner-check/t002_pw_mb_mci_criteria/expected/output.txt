@@ -1,0 +1,180 @@
+                         The GLM Procedure                         
+                      Dependent Variable: lmd                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+age              1         0.10492      0.10492      0.07    0.7952
+agesq            1         0.27829      0.27829      0.18    0.6729
+educg            2       165.64092     82.82046     54.72    <.0001
+Error           19        28.75670      1.51351                    
+
+Root MSE           1.23025    R-Square            0.8532
+Adj R-Sq            0.8222
+
+                                                  The MEANS Procedure
+
+ Variable            Mean        Std Dev
+ ---------------------------------------
+ resid_LMd     -0.0000000      1.1181643
+ ---------------------------------------
+
+                         The GLM Procedure                         
+                      Dependent Variable: lmr                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+age              1         0.18861      0.18861      0.13    0.7180
+agesq            1         0.39746      0.39746      0.28    0.6008
+educg            2       165.19586     82.59793     58.83    <.0001
+Error           19        26.67556      1.40398                    
+
+Root MSE           1.18490    R-Square            0.8618
+Adj R-Sq            0.8327
+
+                                                  The MEANS Procedure
+
+ Variable            Mean        Std Dev
+ ---------------------------------------
+ resid_LMr      0.0000000      1.0769433
+ ---------------------------------------
+
+                         The GLM Procedure                         
+                     Dependent Variable: ltra                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+age              1         0.00717      0.00717      0.89    0.3579
+agesq            1         0.00950      0.00950      1.18    0.2917
+educg            2         0.79428      0.39714     49.19    <.0001
+Error           19         0.15340      0.00807                    
+
+Root MSE           0.08985    R-Square            0.8396
+Adj R-Sq            0.8059
+
+                                                  The MEANS Procedure
+
+ Variable             Mean        Std Dev
+ ----------------------------------------
+ resid_ltra     -0.0000000      0.0816669
+ ----------------------------------------
+
+                         The GLM Procedure                         
+                     Dependent Variable: ltrb                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+age              1         0.01053      0.01053      1.49    0.2373
+agesq            1         0.01336      0.01336      1.89    0.1853
+educg            2         0.58782      0.29391     41.54    <.0001
+Error           19         0.13442      0.00707                    
+
+Root MSE           0.08411    R-Square            0.8184
+Adj R-Sq            0.7801
+
+                                                  The MEANS Procedure
+
+ Variable             Mean        Std Dev
+ ----------------------------------------
+ resid_ltrb     -0.0000000      0.0764487
+ ----------------------------------------
+
+                         The GLM Procedure                         
+                    Dependent Variable: lbnt30                     
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+age              1         0.00155      0.00155      1.55    0.2276
+agesq            1         0.00201      0.00201      2.01    0.1721
+educg            2         0.08464      0.04232     42.47    <.0001
+Error           19         0.01893      0.00100                    
+
+Root MSE           0.03157    R-Square            0.8240
+Adj R-Sq            0.7870
+
+                                                  The MEANS Procedure
+
+ Variable               Mean        Std Dev
+ ------------------------------------------
+ resid_lbnt30     -0.0000000      0.0286904
+ ------------------------------------------
+
+                         The GLM Procedure                         
+                      Dependent Variable: sim                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+age              1         0.04607      0.04607      0.01    0.9114
+agesq            1         0.15858      0.15858      0.04    0.8366
+educg            2       355.94526    177.97263     49.08    <.0001
+Error           19        68.89671      3.62614                    
+
+Root MSE           1.90424    R-Square            0.8383
+Adj R-Sq            0.8042
+
+                                                  The MEANS Procedure
+
+ Variable            Mean        Std Dev
+ ---------------------------------------
+ resid_Sim      0.0000000      1.7307539
+ ---------------------------------------
+
+                         The GLM Procedure                         
+                     Dependent Variable: lhvot                     
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+age              1         0.00126      0.00126      0.78    0.3884
+agesq            1         0.00184      0.00184      1.13    0.3002
+educg            2         0.15494      0.07747     47.76    <.0001
+Error           19         0.03082      0.00162                    
+
+Root MSE           0.04027    R-Square            0.8389
+Adj R-Sq            0.8049
+
+                                                  The MEANS Procedure
+
+ Variable              Mean        Std Dev
+ -----------------------------------------
+ resid_lhvot      0.0000000      0.0366053
+ -----------------------------------------
+
+                         The GLM Procedure                         
+                      Dependent Variable: vrd                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+age              1         0.63326      0.63326      0.23    0.6374
+agesq            1         1.00888      1.00888      0.37    0.5526
+educg            2       316.86716    158.43358     57.41    <.0001
+Error           19        52.43785      2.75989                    
+
+Root MSE           1.66129    R-Square            0.8583
+Adj R-Sq            0.8284
+
+                                                  The MEANS Procedure
+
+ Variable            Mean        Std Dev
+ ---------------------------------------
+ resid_vrd     -0.0000000      1.5099360
+ ---------------------------------------
+
+                         The GLM Procedure                         
+                      Dependent Variable: vrr                      
+
+Source          DF  Sum of Squares  Mean Square   F Value    Pr > F
+--------  --------  --------------  -----------  --------  --------
+age              1         0.46098      0.46098      0.17    0.6865
+agesq            1         0.75668      0.75668      0.28    0.6056
+educg            2       321.29824    160.64912     58.54    <.0001
+Error           19        52.14509      2.74448                    
+
+Root MSE           1.65665    R-Square            0.8604
+Adj R-Sq            0.8311
+
+                                                  The MEANS Procedure
+
+ Variable            Mean        Std Dev
+ ---------------------------------------
+ resid_vrr      0.0000000      1.5057151
+ ---------------------------------------
+

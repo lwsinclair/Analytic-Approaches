@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_adjusted_z_scores",
+  "source_file": "Adjusted Z Scores for NP Summary Scores/Adjusted Z Scores for NP Summary Scores.sas",
+  "source_blob_sha": "26271809358b976799a79914c9214d8d1ecf1991",
+  "source_commit": "6d2f27fc8aa2d5ba4eab6b696ae0beab9d5449c0",
+  "tier": "real_data",
+  "notes": "PROC REG age/sex/educ adjustment + PROC SQL residual standardization for an NP summary score, then a group-level z-score summary. autoexec stands a 24-row mock np_summary_through2022_18053 into the in1 libname (substitution #1, external libname). Logic unchanged; the macro is invoked once for LMd (Logical Memory delayed) so the run is a single clean pass."
+}
